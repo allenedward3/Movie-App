@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+*{
+    font-family:"inter",serif;
+}
+
+
+.card-img-top{
+    width: 100%;
+    height: 25rem;
+    object-fit: cover;
+}
+  
+
+.card-description {
+    display: -webkit-box;
+    -webkit-line-clamp: 3; 
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    min-height: 72px; 
+  }
+  
+.wcontrol{
+   max-width: 1000px;
+}
+
+.format{
+    width: 100%;
+    min-height: 100px;
+    max-height: 600px;
+}
